@@ -113,13 +113,13 @@ url_prefix = "https://www.weather.gov/images/pbz/ghwo/"
 # -----------------------------
 
 days_categories = {
-    1: ["SevereThunderstorms","Tornado","ThunderstormWind","Hail","Lightning","ExcessiveRainfall","Wind","Fog","FireWeather","IceAccumulation","ExtremeHeat","SnowSleet","ExtremeCold","FrostFreeze"],
-    2: ["SevereThunderstorms","Tornado","ThunderstormWind","Hail","Lightning","ExcessiveRainfall","Wind","Fog","FireWeather","IceAccumulation","ExtremeHeat","SnowSleet","ExtremeCold","FrostFreeze"],
-    3: ["SevereThunderstorms","Lightning","ExcessiveRainfall","Wind","Fog","FireWeather","IceAccumulation","FrostFreeze","SnowSleet","ExtremeCold","ExtremeHeat"],
-    4: ["Lightning","Wind","Fog","FireWeather","IceAccumulation","FrostFreeze","SnowSleet","ExtremeCold","ExtremeHeat","ExcessiveRainfall"],
-    5: ["Lightning","Wind","FireWeather","IceAccumulation","FrostFreeze","ExtremeCold","ExtremeHeat","SnowSleet","ExcessiveRainfall"],
-    6: ["Lightning","Wind","FireWeather","IceAccumulation","FrostFreeze","ExtremeCold","ExtremeHeat","SnowSleet"],
-    7: ["Lightning","Wind","FireWeather","IceAccumulation","FrostFreeze","ExtremeCold","ExtremeHeat","SnowSleet"]
+    1: ["SevereThunderstorms","Tornado","ThunderstormWind","Hail","Lightning","ExcessiveRainfall","Wind","Fog","FireWeather","IceAccumulation","ExtremeHeat","WinterStorm","ExtremeCold","FrostFreeze"],
+    2: ["SevereThunderstorms","Tornado","ThunderstormWind","Hail","Lightning","ExcessiveRainfall","Wind","Fog","FireWeather","IceAccumulation","ExtremeHeat","WinterStorm","ExtremeCold","FrostFreeze"],
+    3: ["SevereThunderstorms","Lightning","ExcessiveRainfall","Wind","Fog","FireWeather","IceAccumulation","FrostFreeze","WinterStorm","ExtremeCold","ExtremeHeat"],
+    4: ["Lightning","Wind","Fog","FireWeather","IceAccumulation","FrostFreeze","WinterStorm","ExtremeCold","ExtremeHeat","ExcessiveRainfall"],
+    5: ["Lightning","Wind","FireWeather","IceAccumulation","FrostFreeze","ExtremeCold","ExtremeHeat","WinterStorm","ExcessiveRainfall"],
+    6: ["Lightning","Wind","FireWeather","IceAccumulation","FrostFreeze","ExtremeCold","ExtremeHeat","WinterStorm"],
+    7: ["Lightning","Wind","FireWeather","IceAccumulation","FrostFreeze","ExtremeCold","ExtremeHeat","WinterStorm"]
 }
 
 # -----------------------------
