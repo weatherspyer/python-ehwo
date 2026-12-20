@@ -248,15 +248,18 @@ print("\n✅ Complete")
 # Webhook trigger
 # -----------------------------
 
-script_url = "https://script.google.com/macros/s/AKfycbxFDhQSFu_bhNwCaz497jZyW40ZgYr2EdOnuKK0VxuN1sSt46In-F3FC9RZ4WddE-A/exec"
+script_url = os.environ.get("WEBHOOK_URL")
 
-try:
+if script_url:
+  try:
     response = requests.get(script_url)
 
     if response.status_code == 200:
-        print("📡 Webhook triggered successfully.")
+      print("📡 Webhook triggered successfully.")
     else:
-        print(f"⚠️ Webhook failed: {response.status_code}")
+      print(f"⚠️ Webhook failed: {response.status_code}")
 
-except Exception as e:
+  except Exception as e:
     print(f"🚨 Webhook error: {e}")
+else:
+  print("⚠️ WEBHOOK_URL secret not found. Skipping webhook.")
