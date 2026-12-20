@@ -31,4 +31,5 @@ jobs:
       - name: Run EHWO Script
         env:
           GOOGLE_SHEETS_CREDENTIALS: ${{ secrets.GOOGLE_SHEETS_CREDENTIALS }}
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
         run: python EHWO.py
